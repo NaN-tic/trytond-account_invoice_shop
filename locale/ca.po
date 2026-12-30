@@ -5,3 +5,7 @@ msgstr "Content-Type: text/plain; charset=utf-8\n"
 msgctxt "field:account.invoice,shop:"
 msgid "Shop"
 msgstr "Botiga"
+
+msgctxt "model:ir.rule.group,name:rule_group_invoice_shops"
+msgid "User in shops"
+msgstr "Usuari de les botigues"
